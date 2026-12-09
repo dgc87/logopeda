@@ -1,0 +1,631 @@
+{
+  "version": "2.0",
+  "nombre": "OídoClaro v2 — Banco Clínico de Habla en Ruido",
+  "idioma": "es-ES",
+  "rms_objetivo_dbfs": -20.0,
+  "voces_disponibles": [
+    {
+      "id": "es-ES-AlvaroNeural",
+      "nombre": "Álvaro",
+      "genero": "masculina",
+      "registro": "Voz grave/media"
+    },
+    {
+      "id": "es-ES-ElviraNeural",
+      "nombre": "Elvira",
+      "genero": "femenina",
+      "registro": "Voz aguda clara"
+    },
+    {
+      "id": "es-ES-XimenaNeural",
+      "nombre": "Ximena",
+      "genero": "femenina",
+      "registro": "Voz media cálida"
+    }
+  ],
+  "pares_minimos": [
+    {
+      "id": "pm_01",
+      "categoria": "Oclusivas iniciales (/p/, /t/, /k/)",
+      "objetivo": "pasa",
+      "opciones": ["pasa", "tasa", "casa", "masa"],
+      "texto_tts": "pasa",
+      "voz": "es-ES-ElviraNeural",
+      "contraste": "Sonido suave inicial /p/ frente a /t/ y /k/"
+    },
+    {
+      "id": "pm_02",
+      "categoria": "Oclusivas iniciales (/p/, /t/, /k/)",
+      "objetivo": "tasa",
+      "opciones": ["pasa", "tasa", "casa", "gasa"],
+      "texto_tts": "tasa",
+      "voz": "es-ES-AlvaroNeural",
+      "contraste": "Ataque dental agudo /t/ frente a /p/ y /k/"
+    },
+    {
+      "id": "pm_03",
+      "categoria": "Oclusivas iniciales (/p/, /t/, /k/)",
+      "objetivo": "pala",
+      "opciones": ["pala", "tala", "cala", "sala"],
+      "texto_tts": "pala",
+      "voz": "es-ES-XimenaNeural",
+      "contraste": "Consonante inicial /p/ frente a /t/, /k/ y /s/"
+    },
+    {
+      "id": "pm_04",
+      "categoria": "Oclusivas iniciales (/p/, /t/, /k/)",
+      "objetivo": "cala",
+      "opciones": ["pala", "tala", "cala", "bala"],
+      "texto_tts": "cala",
+      "voz": "es-ES-AlvaroNeural",
+      "contraste": "Consonante velar /k/ frente a /p/, /t/ y /b/"
+    },
+    {
+      "id": "pm_05",
+      "categoria": "Fricativas agudas (/s/, /f/)",
+      "objetivo": "foca",
+      "opciones": ["foca", "poca", "boca", "toca"],
+      "texto_tts": "foca",
+      "voz": "es-ES-ElviraNeural",
+      "contraste": "Soplo suave /f/ (frecuencia alta) frente a /p/, /b/ y /t/"
+    },
+    {
+      "id": "pm_06",
+      "categoria": "Fricativas agudas (/s/, /f/)",
+      "objetivo": "sopa",
+      "opciones": ["sopa", "copa", "ropa", "tropa"],
+      "texto_tts": "sopa",
+      "voz": "es-ES-AlvaroNeural",
+      "contraste": "Silbido agudo /s/ (4-8 kHz) frente a /k/ y /r/"
+    },
+    {
+      "id": "pm_07",
+      "categoria": "Fricativas agudas (/s/, /f/)",
+      "objetivo": "fino",
+      "opciones": ["fino", "pino", "vino", "chino"],
+      "texto_tts": "fino",
+      "voz": "es-ES-XimenaNeural",
+      "contraste": "Fricativa /f/ frente a /p/, /b/ y /ch/"
+    },
+    {
+      "id": "pm_08",
+      "categoria": "Fricativas agudas (/s/, /f/)",
+      "objetivo": "sal",
+      "opciones": ["sal", "cal", "mal", "tal"],
+      "texto_tts": "sal",
+      "voz": "es-ES-ElviraNeural",
+      "contraste": "Fricativa /s/ inicial en monosílabo frente a /k/, /m/ y /t/"
+    },
+    {
+      "id": "pm_09",
+      "categoria": "Africada /ch/ y oclusivas",
+      "objetivo": "chapa",
+      "opciones": ["chapa", "tapa", "capa", "mapa"],
+      "texto_tts": "chapa",
+      "voz": "es-ES-AlvaroNeural",
+      "contraste": "Sonido /ch/ (2-5 kHz) frente a /t/, /k/ y /m/"
+    },
+    {
+      "id": "pm_10",
+      "categoria": "Africada /ch/ y oclusivas",
+      "objetivo": "chico",
+      "opciones": ["chico", "pico", "rico", "mico"],
+      "texto_tts": "chico",
+      "voz": "es-ES-ElviraNeural",
+      "contraste": "Sonido /ch/ inicial frente a /p/, /r/ y /m/"
+    },
+    {
+      "id": "pm_11",
+      "categoria": "Africada /ch/ y oclusivas",
+      "objetivo": "techo",
+      "opciones": ["techo", "pecho", "hecho", "lecho"],
+      "texto_tts": "techo",
+      "voz": "es-ES-XimenaNeural",
+      "contraste": "Oclusiva /t/ inicial frente a /p/, vocal y /l/"
+    },
+    {
+      "id": "pm_12",
+      "categoria": "Africada /ch/ y oclusivas",
+      "objetivo": "coche",
+      "opciones": ["coche", "noche", "broche", "cose"],
+      "texto_tts": "coche",
+      "voz": "es-ES-AlvaroNeural",
+      "contraste": "Contraste /k/ inicial y /ch/ medial frente a /n/ y /s/"
+    },
+    {
+      "id": "pm_13",
+      "categoria": "Contrastes intervocálicos",
+      "objetivo": "peso",
+      "opciones": ["peso", "queso", "beso", "yeso"],
+      "texto_tts": "peso",
+      "voz": "es-ES-ElviraNeural",
+      "contraste": "Consonante inicial sorda /p/ frente a /k/, /b/ y /y/"
+    },
+    {
+      "id": "pm_14",
+      "categoria": "Contrastes intervocálicos",
+      "objetivo": "queso",
+      "opciones": ["peso", "queso", "beso", "seso"],
+      "texto_tts": "queso",
+      "voz": "es-ES-AlvaroNeural",
+      "contraste": "Consonante inicial /k/ frente a /p/, /b/ y /s/"
+    },
+    {
+      "id": "pm_15",
+      "categoria": "Contrastes intervocálicos",
+      "objetivo": "pato",
+      "opciones": ["pato", "dato", "gato", "rato"],
+      "texto_tts": "pato",
+      "voz": "es-ES-XimenaNeural",
+      "contraste": "Oclusiva sorda /p/ frente a sonoras /d/, /g/ y /r/"
+    },
+    {
+      "id": "pm_16",
+      "categoria": "Contrastes intervocálicos",
+      "objetivo": "capa",
+      "opciones": ["capa", "cama", "cana", "caja"],
+      "texto_tts": "capa",
+      "voz": "es-ES-ElviraNeural",
+      "contraste": "Consonante en mitad de palabra /p/ frente a /m/, /n/ y /j/"
+    },
+    {
+      "id": "pm_17",
+      "categoria": "Líquidas y vibrantes (/r/, /rr/, /l/)",
+      "objetivo": "pero",
+      "opciones": ["pero", "perro", "pelo", "peso"],
+      "texto_tts": "pero",
+      "voz": "es-ES-AlvaroNeural",
+      "contraste": "Vibrante suave /r/ frente a doble /rr/, /l/ y /s/"
+    },
+    {
+      "id": "pm_18",
+      "categoria": "Líquidas y vibrantes (/r/, /rr/, /l/)",
+      "objetivo": "perro",
+      "opciones": ["pero", "perro", "pelo", "cerro"],
+      "texto_tts": "perro",
+      "voz": "es-ES-ElviraNeural",
+      "contraste": "Vibrante múltiple /rr/ frente a /r/ suave y /l/"
+    },
+    {
+      "id": "pm_19",
+      "categoria": "Líquidas y vibrantes (/r/, /rr/, /l/)",
+      "objetivo": "caro",
+      "opciones": ["caro", "carro", "calo", "caso"],
+      "texto_tts": "caro",
+      "voz": "es-ES-XimenaNeural",
+      "contraste": "Vibrante suave /r/ medial frente a /rr/, /l/ y /s/"
+    },
+    {
+      "id": "pm_20",
+      "categoria": "Líquidas y vibrantes (/r/, /rr/, /l/)",
+      "objetivo": "carro",
+      "opciones": ["caro", "carro", "calo", "tarro"],
+      "texto_tts": "carro",
+      "voz": "es-ES-AlvaroNeural",
+      "contraste": "Consonante doble /rr/ y /k/ inicial"
+    },
+    {
+      "id": "pm_21",
+      "categoria": "Consonantes finales y nasales",
+      "objetivo": "dos",
+      "opciones": ["dos", "tos", "voz", "nos"],
+      "texto_tts": "dos",
+      "voz": "es-ES-ElviraNeural",
+      "contraste": "Sonora /d/ frente a sorda aspirada /t/ y nasal /n/"
+    },
+    {
+      "id": "pm_22",
+      "categoria": "Consonantes finales y nasales",
+      "objetivo": "tos",
+      "opciones": ["dos", "tos", "sol", "col"],
+      "texto_tts": "tos",
+      "voz": "es-ES-AlvaroNeural",
+      "contraste": "Ataque agudo /t/ y /s/ final frente a /d/ y /l/"
+    },
+    {
+      "id": "pm_23",
+      "categoria": "Consonantes finales y nasales",
+      "objetivo": "cama",
+      "opciones": ["cama", "cana", "caña", "capa"],
+      "texto_tts": "cama",
+      "voz": "es-ES-XimenaNeural",
+      "contraste": "Nasales mediales /m/ frente a /n/, /ñ/ y /p/"
+    },
+    {
+      "id": "pm_24",
+      "categoria": "Consonantes finales y nasales",
+      "objetivo": "cana",
+      "opciones": ["cama", "cana", "caña", "cara"],
+      "texto_tts": "cana",
+      "voz": "es-ES-AlvaroNeural",
+      "contraste": "Nasal alveolar /n/ frente a /m/, /ñ/ y /r/"
+    },
+    {
+      "id": "pm_25",
+      "categoria": "Fricativas /θ/ frente a /s/",
+      "objetivo": "casa",
+      "opciones": ["casa", "caza", "pasa", "masa"],
+      "texto_tts": "casa",
+      "voz": "es-ES-ElviraNeural",
+      "contraste": "Fricativa alveolar /s/ frente a interdental /θ/ (z) y oclusiva /p/"
+    },
+    {
+      "id": "pm_26",
+      "categoria": "Fricativas /θ/ frente a /s/",
+      "objetivo": "caza",
+      "opciones": ["casa", "caza", "taza", "gasa"],
+      "texto_tts": "caza",
+      "voz": "es-ES-AlvaroNeural",
+      "contraste": "Fricativa interdental /θ/ (z) frente a /s/ y /g/"
+    },
+    {
+      "id": "pm_27",
+      "categoria": "Fricativas /θ/ frente a /s/",
+      "objetivo": "cien",
+      "opciones": ["cien", "sien", "bien", "tren"],
+      "texto_tts": "cien",
+      "voz": "es-ES-XimenaNeural",
+      "contraste": "Fricativa /θ/ inicial (c+i) frente a /s/, /b/ y /tr/"
+    },
+    {
+      "id": "pm_28",
+      "categoria": "Fricativas /θ/ frente a /s/",
+      "objetivo": "zumo",
+      "opciones": ["zumo", "sumo", "humo", "rumbo"],
+      "texto_tts": "zumo",
+      "voz": "es-ES-ElviraNeural",
+      "contraste": "Fricativa suave /θ/ inicial (z) frente a /s/ y vocal"
+    },
+    {
+      "id": "pm_29",
+      "categoria": "Oclusivas sonoras y sordas (/b/-/p/, /d/-/t/, /g/-/k/)",
+      "objetivo": "bata",
+      "opciones": ["bata", "pata", "gata", "lata"],
+      "texto_tts": "bata",
+      "voz": "es-ES-AlvaroNeural",
+      "contraste": "Oclusiva sonora /b/ frente a sorda /p/, velar /g/ y lateral /l/"
+    },
+    {
+      "id": "pm_30",
+      "categoria": "Oclusivas sonoras y sordas (/b/-/p/, /d/-/t/, /g/-/k/)",
+      "objetivo": "pata",
+      "opciones": ["bata", "pata", "mata", "rata"],
+      "texto_tts": "pata",
+      "voz": "es-ES-ElviraNeural",
+      "contraste": "Oclusiva sorda /p/ frente a sonora /b/, nasal /m/ y vibrante /rr/"
+    },
+    {
+      "id": "pm_31",
+      "categoria": "Oclusivas sonoras y sordas (/b/-/p/, /d/-/t/, /g/-/k/)",
+      "objetivo": "gasa",
+      "opciones": ["gasa", "casa", "pasa", "tasa"],
+      "texto_tts": "gasa",
+      "voz": "es-ES-XimenaNeural",
+      "contraste": "Oclusiva velar sonora /g/ frente a sorda /k/, /p/ y /t/"
+    },
+    {
+      "id": "pm_32",
+      "categoria": "Oclusivas sonoras y sordas (/b/-/p/, /d/-/t/, /g/-/k/)",
+      "objetivo": "duna",
+      "opciones": ["duna", "tuna", "luna", "cuna"],
+      "texto_tts": "duna",
+      "voz": "es-ES-AlvaroNeural",
+      "contraste": "Oclusiva dental sonora /d/ frente a sorda /t/, /l/ y /k/"
+    },
+    {
+      "id": "pm_33",
+      "categoria": "Grupos consonánticos (/pl/, /pr/, /tr/, /bl/)",
+      "objetivo": "plato",
+      "opciones": ["plato", "pato", "trato", "grato"],
+      "texto_tts": "plato",
+      "voz": "es-ES-ElviraNeural",
+      "contraste": "Grupo inicial /pl/ frente a oclusiva simple /p/ y /tr/"
+    },
+    {
+      "id": "pm_34",
+      "categoria": "Grupos consonánticos (/pl/, /pr/, /tr/, /bl/)",
+      "objetivo": "prado",
+      "opciones": ["prado", "grado", "lado", "dado"],
+      "texto_tts": "prado",
+      "voz": "es-ES-AlvaroNeural",
+      "contraste": "Grupo inicial /pr/ frente a /gr/, /l/ y /d/"
+    },
+    {
+      "id": "pm_35",
+      "categoria": "Grupos consonánticos (/pl/, /pr/, /tr/, /bl/)",
+      "objetivo": "trigo",
+      "opciones": ["trigo", "digo", "sigo", "higo"],
+      "texto_tts": "trigo",
+      "voz": "es-ES-XimenaNeural",
+      "contraste": "Grupo /tr/ inicial frente a /d/, /s/ y vocal"
+    },
+    {
+      "id": "pm_36",
+      "categoria": "Grupos consonánticos (/pl/, /pr/, /tr/, /bl/)",
+      "objetivo": "blanca",
+      "opciones": ["blanca", "franca", "tranca", "banca"],
+      "texto_tts": "blanca",
+      "voz": "es-ES-ElviraNeural",
+      "contraste": "Grupo /bl/ frente a /fr/, /tr/ y /b/ simple"
+    },
+    {
+      "id": "pm_37",
+      "categoria": "Acentuación y prosodia",
+      "objetivo": "paso",
+      "opciones": ["paso", "pasó", "peso", "poso"],
+      "texto_tts": "paso",
+      "voz": "es-ES-AlvaroNeural",
+      "contraste": "Acento en la primera sílaba (llana) frente a sílaba final (aguda)"
+    },
+    {
+      "id": "pm_38",
+      "categoria": "Acentuación y prosodia",
+      "objetivo": "pasó",
+      "opciones": ["paso", "pasó", "vaso", "caso"],
+      "texto_tts": "pasó",
+      "voz": "es-ES-XimenaNeural",
+      "contraste": "Acento agudo en la vocal final frente a palabra llana"
+    },
+    {
+      "id": "pm_39",
+      "categoria": "Acentuación y prosodia",
+      "objetivo": "canto",
+      "opciones": ["canto", "cantó", "tanto", "santo"],
+      "texto_tts": "canto",
+      "voz": "es-ES-ElviraNeural",
+      "contraste": "Acento llano en 'can-' frente a agudo en '-tó' y consonantes /t/, /s/"
+    },
+    {
+      "id": "pm_40",
+      "categoria": "Acentuación y prosodia",
+      "objetivo": "cantó",
+      "opciones": ["canto", "cantó", "contó", "montó"],
+      "texto_tts": "cantó",
+      "voz": "es-ES-AlvaroNeural",
+      "contraste": "Golpe de voz final en '-tó' y vocal abierta /a/ frente a /o/"
+    }
+  ],
+  "frases_cotidianas": [
+    {
+      "id": "fr_01",
+      "categoria": "Salud y Citas",
+      "texto_tts": "Mañana tengo cita con el médico a las seis de la tarde.",
+      "pregunta": "¿A qué hora es la cita con el médico?",
+      "objetivo": "A las seis",
+      "opciones": ["A las seis", "A las tres", "A las siete", "A las diez"],
+      "voz": "es-ES-ElviraNeural",
+      "pista": "Presta atención al número con sonido /s/."
+    },
+    {
+      "id": "fr_02",
+      "categoria": "Hogar y Comidas",
+      "texto_tts": "¿Me puedes pasar el bote de sal que está en la mesa?",
+      "pregunta": "¿Qué ha pedido que le pasen?",
+      "objetivo": "La sal",
+      "opciones": ["La sal", "El pan", "La miel", "El té"],
+      "voz": "es-ES-AlvaroNeural",
+      "pista": "Palabra corta que empieza por /s/."
+    },
+    {
+      "id": "fr_03",
+      "categoria": "Restaurante y Comidas",
+      "texto_tts": "Hoy vamos a cenar sopa caliente y pescado al horno.",
+      "pregunta": "¿Qué primer plato van a cenar?",
+      "objetivo": "Sopa",
+      "opciones": ["Sopa", "Pasta", "Ensalada", "Crema"],
+      "voz": "es-ES-XimenaNeural",
+      "pista": "Empieza por el sonido agudo /s/."
+    },
+    {
+      "id": "fr_04",
+      "categoria": "Calle y Transporte",
+      "texto_tts": "El autobús hacia el centro sale de la parada número cuatro.",
+      "pregunta": "¿De qué parada sale el autobús?",
+      "objetivo": "Número cuatro",
+      "opciones": ["Número cuatro", "Número catorce", "Número cinco", "Número dos"],
+      "voz": "es-ES-AlvaroNeural",
+      "pista": "Fíjate en el número exacto al final de la frase."
+    },
+    {
+      "id": "fr_05",
+      "categoria": "Compras",
+      "texto_tts": "Por favor, ponme cuarto kilo de queso fresco y una barra de pan.",
+      "pregunta": "¿Qué ha pedido en la tienda?",
+      "objetivo": "Queso fresco",
+      "opciones": ["Queso fresco", "Jamón cocido", "Pescado fresco", "Pollo asado"],
+      "voz": "es-ES-ElviraNeural",
+      "pista": "Presta atención a las consonantes /k/ y /s/."
+    },
+    {
+      "id": "fr_06",
+      "categoria": "Salud y Citas",
+      "texto_tts": "Recuerda tomar la pastilla azul después del desayuno.",
+      "pregunta": "¿Cuándo hay que tomar la pastilla?",
+      "objetivo": "Después del desayuno",
+      "opciones": ["Después del desayuno", "Antes de comer", "Después de cenar", "Antes de dormir"],
+      "voz": "es-ES-AlvaroNeural",
+      "pista": "Escucha el momento del día al final."
+    },
+    {
+      "id": "fr_07",
+      "categoria": "Familia",
+      "texto_tts": "Mi nieta Sofía viene a visitarnos este sábado por la mañana.",
+      "pregunta": "¿Quién viene de visita el sábado?",
+      "objetivo": "Sofía",
+      "opciones": ["Sofía", "Lucía", "María", "Julia"],
+      "voz": "es-ES-ElviraNeural",
+      "pista": "El nombre combina /s/ y /f/."
+    },
+    {
+      "id": "fr_08",
+      "categoria": "Cafetería",
+      "texto_tts": "En la cafetería pedí un café con leche templada y una tostada.",
+      "pregunta": "¿Cómo pidió la leche?",
+      "objetivo": "Templada",
+      "opciones": ["Templada", "Muy fría", "Muy caliente", "Condensada"],
+      "voz": "es-ES-XimenaNeural",
+      "pista": "Escucha el adjetivo justo después de leche."
+    },
+    {
+      "id": "fr_09",
+      "categoria": "Hogar",
+      "texto_tts": "Deja las llaves de casa encima del mueble de la entrada.",
+      "pregunta": "¿Dónde hay que dejar las llaves?",
+      "objetivo": "En la entrada",
+      "opciones": ["En la entrada", "En la cocina", "En la mesa", "En el salón"],
+      "voz": "es-ES-AlvaroNeural",
+      "pista": "Última palabra de la frase."
+    },
+    {
+      "id": "fr_10",
+      "categoria": "Calle y Farmacia",
+      "texto_tts": "La farmacia de guardia está justo enfrente de la plaza mayor.",
+      "pregunta": "¿Dónde está la farmacia de guardia?",
+      "objetivo": "Plaza mayor",
+      "opciones": ["Plaza mayor", "Calle ancha", "Estación norte", "Mercado central"],
+      "voz": "es-ES-ElviraNeural",
+      "pista": "Lugar público al final de la frase."
+    },
+    {
+      "id": "fr_11",
+      "categoria": "Tiempo y Clima",
+      "texto_tts": "Este fin de semana hará sol, pero refrescará por la noche.",
+      "pregunta": "¿Qué tiempo hará este fin de semana?",
+      "objetivo": "Sol y fresco de noche",
+      "opciones": ["Sol y fresco de noche", "Lluvia todo el día", "Viento muy fuerte", "Nublado sin frío"],
+      "voz": "es-ES-AlvaroNeural",
+      "pista": "Combina tiempo soleado con bajada térmica nocturna."
+    },
+    {
+      "id": "fr_12",
+      "categoria": "Teléfono",
+      "texto_tts": "Te llamo luego cuando salga del supermercado con la compra.",
+      "pregunta": "¿Cuándo llamará por teléfono?",
+      "objetivo": "Al salir del súper",
+      "opciones": ["Al salir del súper", "Al llegar al banco", "Desde el médico", "Por la mañana"],
+      "voz": "es-ES-XimenaNeural",
+      "pista": "Presta atención al establecimiento mencionado."
+    },
+    {
+      "id": "fr_13",
+      "categoria": "Compras",
+      "texto_tts": "Por favor, ¿me puede dar el cambio en monedas pequeñas?",
+      "pregunta": "¿Cómo pide el cambio?",
+      "objetivo": "Monedas pequeñas",
+      "opciones": ["Monedas pequeñas", "Billetes grandes", "Pago con tarjeta", "Todo en billetes"],
+      "voz": "es-ES-ElviraNeural",
+      "pista": "Escucha las dos últimas palabras."
+    },
+    {
+      "id": "fr_14",
+      "categoria": "Transporte",
+      "texto_tts": "El tren de las diez y cuarto llega al andén número tres.",
+      "pregunta": "¿A qué andén llega el tren?",
+      "objetivo": "Andén tres",
+      "opciones": ["Andén tres", "Andén diez", "Andén seis", "Andén trece"],
+      "voz": "es-ES-AlvaroNeural",
+      "pista": "Distingue el número final del horario del tren."
+    },
+    {
+      "id": "fr_15",
+      "categoria": "Hogar",
+      "texto_tts": "No olvides cerrar la ventana del salón antes de salir.",
+      "pregunta": "¿Qué hay que cerrar antes de salir?",
+      "objetivo": "La ventana",
+      "opciones": ["La ventana", "La persiana", "La puerta", "El balcón"],
+      "voz": "es-ES-XimenaNeural",
+      "pista": "Objeto del salón mencionado tras el verbo cerrar."
+    },
+    {
+      "id": "fr_16",
+      "categoria": "Ocio y Familia",
+      "texto_tts": "Esta tarde quedamos en el parque para dar un paseo tranquilo.",
+      "pregunta": "¿Dónde han quedado esta tarde?",
+      "objetivo": "En el parque",
+      "opciones": ["En el parque", "En el cine", "En la plaza", "En el bar"],
+      "voz": "es-ES-ElviraNeural",
+      "pista": "Lugar con sonido inicial /p/ y /k/."
+    },
+    {
+      "id": "fr_17",
+      "categoria": "Banco y Trámites",
+      "texto_tts": "He ido a la sucursal del banco para actualizar la cartilla.",
+      "pregunta": "¿A dónde ha ido?",
+      "objetivo": "Al banco",
+      "opciones": ["Al banco", "Al correo", "Al mercado", "Al médico"],
+      "voz": "es-ES-AlvaroNeural",
+      "pista": "Presta atención al establecimiento tras 'sucursal'."
+    },
+    {
+      "id": "fr_18",
+      "categoria": "Salud y Audición",
+      "texto_tts": "Necesito cambiar las pilas pequeñas de mis audífonos.",
+      "pregunta": "¿Qué necesita cambiar?",
+      "objetivo": "Las pilas",
+      "opciones": ["Las pilas", "Las gafas", "Las llaves", "Las fundas"],
+      "voz": "es-ES-XimenaNeural",
+      "pista": "Empieza por el sonido suave /p/."
+    },
+    {
+      "id": "fr_19",
+      "categoria": "Hogar y Comidas",
+      "texto_tts": "Pon el aceite a calentar antes de echar las patatas.",
+      "pregunta": "¿Qué hay que poner a calentar?",
+      "objetivo": "El aceite",
+      "opciones": ["El aceite", "El agua", "La leche", "El caldo"],
+      "voz": "es-ES-ElviraNeural",
+      "pista": "Escucha la palabra con sonido /θ/ antes de calentar."
+    },
+    {
+      "id": "fr_20",
+      "categoria": "Calle y Correo",
+      "texto_tts": "El cartero dejó un aviso en el buzón para recoger un paquete.",
+      "pregunta": "¿Qué dejó el cartero en el buzón?",
+      "objetivo": "Un aviso",
+      "opciones": ["Un aviso", "Una revista", "Un periódico", "Una factura"],
+      "voz": "es-ES-AlvaroNeural",
+      "pista": "Objeto breve mencionado antes de 'buzón'."
+    },
+    {
+      "id": "fr_21",
+      "categoria": "Familia",
+      "texto_tts": "Mi nieto Pablo cumple doce años el próximo domingo.",
+      "pregunta": "¿Cuántos años cumple Pablo?",
+      "objetivo": "Doce años",
+      "opciones": ["Doce años", "Once años", "Trece años", "Diez años"],
+      "voz": "es-ES-XimenaNeural",
+      "pista": "Distingue /d/ inicial y /θ/ intermedia."
+    },
+    {
+      "id": "fr_22",
+      "categoria": "Citas y Agenda",
+      "texto_tts": "Tengo hora en la peluquería el jueves a las once y media.",
+      "pregunta": "¿Qué día tiene peluquería?",
+      "objetivo": "El jueves",
+      "opciones": ["El jueves", "El martes", "El lunes", "El viernes"],
+      "voz": "es-ES-ElviraNeural",
+      "pista": "Día de la semana con sonido /j/ inicial."
+    },
+    {
+      "id": "fr_23",
+      "categoria": "Vecinos y Hogar",
+      "texto_tts": "La vecina del quinto piso me prestó un poco de azúcar.",
+      "pregunta": "¿Qué le prestó la vecina?",
+      "objetivo": "Azúcar",
+      "opciones": ["Azúcar", "Harina", "Arroz", "Café"],
+      "voz": "es-ES-AlvaroNeural",
+      "pista": "Última palabra de la frase."
+    },
+    {
+      "id": "fr_24",
+      "categoria": "Hogar",
+      "texto_tts": "Baja un poco el volumen de la televisión para hablar mejor.",
+      "pregunta": "¿Qué pide bajar?",
+      "objetivo": "La televisión",
+      "opciones": ["La televisión", "La radio", "La persiana", "La música"],
+      "voz": "es-ES-XimenaNeural",
+      "pista": "Aparato mencionado después de 'volumen'."
+    }
+  ]
+}
+
